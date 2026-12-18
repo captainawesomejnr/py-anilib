@@ -44,5 +44,3 @@ class App:
                 # Always restore cursor and move to a new line
                 print("\x1b[?25h\n", end="", flush=True)                         
 
-App.Load.loadingBar(100)
-        
