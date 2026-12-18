@@ -1,7 +1,7 @@
 import time
 
 class Text:
-    def typewriter(text, duration, trailing = "\n"):
+    def typewriter(text:str , duration: float, trailing: str = "\n"):
         for char in text:
             print(char, end = "")
             time.sleep(duration)
@@ -9,7 +9,7 @@ class Text:
 
 class App:
     class Load:
-        def fakeLoad(duration, name=None):
+        def fakeLoad(duration: float, name: str | None = None):
             if name == None:
                 print("Loading...", end=" ")
             else:
@@ -21,7 +21,7 @@ class App:
                 for i in range(0,todel):
                     print("\x1b[P", end="")
 
-        def loadingBar(total: int, width: int = 40, appName: str = None) -> None:
+        def loadingBar(total: int, width: int = 40, appName: str | None = None) -> None:
             # Hide cursor
             print("\x1b[?25l", end="", flush=True)
             
